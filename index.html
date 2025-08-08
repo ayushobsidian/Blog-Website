@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog - Thoughts, Ideas & Stories</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>My Blog</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#blog" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <div class="search-header">
+                <h3>Search Articles</h3>
+                <button class="close-search" id="closeSearch">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="search-input-container">
+                <input type="text" id="searchInput" placeholder="Search for articles, topics, or keywords...">
+                <button class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to My Blog</h1>
+                <p class="hero-subtitle">Exploring ideas, sharing stories, and connecting through words</p>
+                <p class="hero-description">
+                    Discover insightful articles about technology, life, creativity, and everything in between. 
+                    Join me on this journey of learning and growth.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#blog" class="btn btn-primary">Read Latest Posts</a>
+                    <a href="#newsletter" class="btn btn-secondary">Subscribe</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-illustration">
+                    <i class="fas fa-pen-fancy"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- Blog Posts Section -->
+                <section id="blog" class="blog-section">
+                    <div class="section-header">
+                        <h2>Latest Articles</h2>
+                        <div class="filter-tabs">
+                            <button class="filter-tab active" data-category="all">All</button>
+                            <button class="filter-tab" data-category="technology">Technology</button>
+                            <button class="filter-tab" data-category="lifestyle">Lifestyle</button>
+                            <button class="filter-tab" data-category="creativity">Creativity</button>
+                        </div>
+                    </div>
+
+                    <div class="blog-grid" id="blogGrid">
+                        <!-- Featured Post -->
+                        <article class="blog-post featured" data-category="technology">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI and Machine Learning">
+                                <div class="post-category">Technology</div>
+                            </div>
+                            <div class="post-content">
+                                <div class="post-meta">
+                                    <span class="post-date">December 15, 2024</span>
+                                    <span class="post-read-time">8 min read</span>
+                                </div>
+                                <h3 class="post-title">
+                                    <a href="post.html">The Future of Artificial Intelligence: What to Expect in 2025</a>
+                                </h3>
+                                <p class="post-excerpt">
+                                    Explore the latest developments in AI technology and how they're shaping our future. 
+                                    From machine learning breakthroughs to ethical considerations, discover what's next.
+                                </p>
+                                <div class="post-footer">
+                                    <div class="post-author">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Author">
+                                        <span>By John Doe</span>
+                                    </div>
+                                    <div class="post-stats">
+                                        <span><i class="fas fa-heart"></i> 245</span>
+                                        <span><i class="fas fa-comment"></i> 18</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Regular Posts -->
+                        <article class="blog-post" data-category="lifestyle">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Productivity Tips">
+                                <div class="post-category">Lifestyle</div>
+                            </div>
+                            <div class="post-content">
+                                <div class="post-meta">
+                                    <span class="post-date">December 12, 2024</span>
+                                    <span class="post-read-time">5 min read</span>
+                                </div>
+                                <h3 class="post-title">
+                                    <a href="post.html">10 Productivity Hacks That Actually Work</a>
+                                </h3>
+                                <p class="post-excerpt">
+                                    Discover proven strategies to boost your productivity and achieve more in less time. 
+                                    Simple yet effective techniques for better focus and efficiency.
+                                </p>
+                                <div class="post-footer">
+                                    <div class="post-author">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Author">
+                                        <span>By Jane Smith</span>
+                                    </div>
+                                    <div class="post-stats">
+                                        <span><i class="fas fa-heart"></i> 189</span>
+                                        <span><i class="fas fa-comment"></i> 12</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="blog-post" data-category="creativity">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Creative Process">
+                                <div class="post-category">Creativity</div>
+                            </div>
+                            <div class="post-content">
+                                <div class="post-meta">
+                                    <span class="post-date">December 10, 2024</span>
+                                    <span class="post-read-time">6 min read</span>
+                                </div>
+                                <h3 class="post-title">
+                                    <a href="post.html">Unlocking Your Creative Potential</a>
+                                </h3>
+                                <p class="post-excerpt">
+                                    Learn how to overcome creative blocks and tap into your innate creativity. 
+                                    Practical exercises and mindset shifts for artistic growth.
+                                </p>
+                                <div class="post-footer">
+                                    <div class="post-author">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Author">
+                                        <span>By Mike Johnson</span>
+                                    </div>
+                                    <div class="post-stats">
+                                        <span><i class="fas fa-heart"></i> 156</span>
+                                        <span><i class="fas fa-comment"></i> 9</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="blog-post" data-category="technology">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Web Development">
+                                <div class="post-category">Technology</div>
+                            </div>
+                            <div class="post-content">
+                                <div class="post-meta">
+                                    <span class="post-date">December 8, 2024</span>
+                                    <span class="post-read-time">7 min read</span>
+                                </div>
+                                <h3 class="post-title">
+                                    <a href="post.html">Modern Web Development Trends in 2024</a>
+                                </h3>
+                                <p class="post-excerpt">
+                                    Stay ahead of the curve with the latest web development trends and technologies. 
+                                    From frameworks to performance optimization techniques.
+                                </p>
+                                <div class="post-footer">
+                                    <div class="post-author">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Author">
+                                        <span>By John Doe</span>
+                                    </div>
+                                    <div class="post-stats">
+                                        <span><i class="fas fa-heart"></i> 203</span>
+                                        <span><i class="fas fa-comment"></i> 15</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="blog-post" data-category="lifestyle">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mindfulness">
+                                <div class="post-category">Lifestyle</div>
+                            </div>
+                            <div class="post-content">
+                                <div class="post-meta">
+                                    <span class="post-date">December 5, 2024</span>
+                                    <span class="post-read-time">4 min read</span>
+                                </div>
+                                <h3 class="post-title">
+                                    <a href="post.html">Mindfulness in the Digital Age</a>
+                                </h3>
+                                <p class="post-excerpt">
+                                    Find balance in our hyperconnected world through mindfulness practices. 
+                                    Simple techniques to stay present and reduce digital overwhelm.
+                                </p>
+                                <div class="post-footer">
+                                    <div class="post-author">
+                                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Author">
+                                        <span>By Jane Smith</span>
+                                    </div>
+                                    <div class="post-stats">
+                                        <span><i class="fas fa-heart"></i> 178</span>
+                                        <span><i class="fas fa-comment"></i> 11</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="blog-post" data-category="creativity">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Writing Tips">
+                                <div class="post-category">Creativity</div>
+                            </div>
+                            <div class="post-content">
+                                <div class="post-meta">
+                                    <span class="post-date">December 3, 2024</span>
+                                    <span class="post-read-time">5 min read</span>
+                                </div>
+                                <h3 class="post-title">
+                                    <a href="post.html">The Art of Storytelling</a>
+                                </h3>
+                                <p class="post-excerpt">
+                                    Master the craft of storytelling and captivate your audience. 
+                                    Learn the fundamental elements that make stories memorable and engaging.
+                                </p>
+                                <div class="post-footer">
+                                    <div class="post-author">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Author">
+                                        <span>By Mike Johnson</span>
+                                    </div>
+                                    <div class="post-stats">
+                                        <span><i class="fas fa-heart"></i> 134</span>
+                                        <span><i class="fas fa-comment"></i> 8</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Load More Button -->
+                    <div class="load-more-container">
+                        <button class="btn btn-secondary" id="loadMoreBtn">Load More Posts</button>
+                    </div>
+                </section>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <!-- Newsletter Signup -->
+                    <div class="sidebar-widget newsletter-widget" id="newsletter">
+                        <h3>Subscribe to Newsletter</h3>
+                        <p>Get the latest articles and insights delivered to your inbox.</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+
+                    <!-- Popular Posts -->
+                    <div class="sidebar-widget">
+                        <h3>Popular Posts</h3>
+                        <div class="popular-posts">
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="AI Article">
+                                <div class="popular-post-content">
+                                    <h4><a href="post.html">The Future of AI</a></h4>
+                                    <span class="post-date">Dec 15, 2024</span>
+                                </div>
+                            </div>
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Productivity">
+                                <div class="popular-post-content">
+                                    <h4><a href="post.html">Productivity Hacks</a></h4>
+                                    <span class="post-date">Dec 12, 2024</span>
+                                </div>
+                            </div>
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Creativity">
+                                <div class="popular-post-content">
+                                    <h4><a href="post.html">Creative Potential</a></h4>
+                                    <span class="post-date">Dec 10, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="categories-list">
+                            <li><a href="#technology">Technology <span>(15)</span></a></li>
+                            <li><a href="#lifestyle">Lifestyle <span>(12)</span></a></li>
+                            <li><a href="#creativity">Creativity <span>(8)</span></a></li>
+                            <li><a href="#business">Business <span>(6)</span></a></li>
+                            <li><a href="#health">Health <span>(4)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Tags -->
+                    <div class="sidebar-widget">
+                        <h3>Popular Tags</h3>
+                        <div class="tags-cloud">
+                            <a href="#ai" class="tag">AI</a>
+                            <a href="#productivity" class="tag">Productivity</a>
+                            <a href="#creativity" class="tag">Creativity</a>
+                            <a href="#technology" class="tag">Technology</a>
+                            <a href="#mindfulness" class="tag">Mindfulness</a>
+                            <a href="#web-development" class="tag">Web Development</a>
+                            <a href="#lifestyle" class="tag">Lifestyle</a>
+                            <a href="#storytelling" class="tag">Storytelling</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About This Blog</h2>
+                    <p>
+                        Welcome to my digital space where I share thoughts, experiences, and insights about 
+                        technology, lifestyle, creativity, and everything that inspires me. This blog is a 
+                        platform for meaningful conversations and continuous learning.
+                    </p>
+                    <p>
+                        I believe in the power of words to connect, inspire, and transform. Through these 
+                        articles, I hope to share valuable knowledge and spark interesting discussions with 
+                        readers from around the world.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Articles Published</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50K+</h3>
+                            <p>Monthly Readers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Years Writing</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Blog Author">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Have a question, suggestion, or just want to say hello? I'd love to hear from you!</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@myblog.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New York, NY</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>My Blog</h3>
+                    <p>Sharing thoughts, ideas, and stories that inspire and connect.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="#lifestyle">Lifestyle</a></li>
+                        <li><a href="#creativity">Creativity</a></li>
+                        <li><a href="#business">Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for the latest updates and articles.</p>
+                    <form class="footer-newsletter">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 My Blog. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
